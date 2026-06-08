@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card View Pictures</title>
+    <link rel="stylesheet" href="./css/glass.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer type="text/javascript" src="./js/page1.js"></script>
+    <!-- <script defer type="text/javascript" src="./js/serverpage1.js"></script> -->
+</head>
+<body>
+    <div id="container" >
+        <div style="display:flex"> 
+            <div id="h2">
+                <h2>Memories in Picture&nbsp;&nbsp;<span id="h2-span"></span></h2>
+            </div>
+            <div id="input-images">
+                <label id="label-img" for="get-files">Select Images</label>
+                <input type="file" name="list-file" id="get-files" style="display:none" multiple />
+                <label for="" style="font-size: 18px;">|</label>
+                <label for="sizeType" style="font-size: 12px;">O/Size</label>
+                <input type="checkbox" id="sizeType" name="sizeType" value="fill"></inpt>
+            </div>
+        </div>
+        <div id="mid-msg">
+            <div style="font-size: 16px;">
+                <u>Host PC:</u><br>
+                1. Select folder Cardimages on your Computer<br>
+                2. Copy images few or more on your computer to folder /assets<br>
+                3. Open index.html in Browser<br>
+                <u>Remote/Local Server:</u><br>
+                1. Load images on server Cardimages/assets (any available method)<br>
+                2. Enter Url as (mydomain.com)/Cardimages or localhost/Cardimages</br>
+                   (using available server path)<br>
+                <u>For Locall/Remote:</u><br>
+                1. On Page click option "Select Images", file select will appear<br>
+                2. Select Files from folder /assets or Ctrl+A for all Images.<br>
+                3. Images will appear in organized Card view style if not then Refresh page<br>
+                4. Image Dimensions adjusted<span style="font-size: 12px;"> (Recommended)</span> option to select original.
+            </div> 
+        </div>
+        <div id="img"></div>
+        <div id="h3"><h3></h3></div>
+    </div>
+</body>
+</html>
+                                                           
